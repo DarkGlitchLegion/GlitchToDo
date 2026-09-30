@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="@color/surface_dark">
+ <LinearLayout android:orientation="vertical" android:padding="24dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+  <TextView android:text="New Daily Routine" android:textColor="@color/text_primary" android:textSize="24sp" android:textStyle="bold" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+  <com.google.android.material.textfield.TextInputLayout android:hint="Routine title" android:layout_width="match_parent" android:layout_height="wrap_content"><com.google.android.material.textfield.TextInputEditText android:id="@+id/routineTitle" android:singleLine="true" android:layout_width="match_parent" android:layout_height="wrap_content"/></com.google.android.material.textfield.TextInputLayout>
+  <com.google.android.material.textfield.TextInputLayout android:hint="Description" android:layout_width="match_parent" android:layout_height="wrap_content"><com.google.android.material.textfield.TextInputEditText android:id="@+id/routineDescription" android:inputType="textCapSentences|textMultiLine" android:minLines="2" android:layout_width="match_parent" android:layout_height="wrap_content"/></com.google.android.material.textfield.TextInputLayout>
+  <Button android:id="@+id/routineTime" android:text="Choose time" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+  <CheckBox android:id="@+id/routineActive" android:text="Active" android:checked="true" android:textColor="@color/text_primary" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+  <Button android:id="@+id/saveRoutine" android:text="Save Routine" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+ </LinearLayout>
+</ScrollView>

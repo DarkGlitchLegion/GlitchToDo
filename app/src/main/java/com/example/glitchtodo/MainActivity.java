@@ -31,6 +31,7 @@ public class MainActivity extends AppCompatActivity {
             requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS}, 41);
         }
         repository = new TaskRepository(getApplicationContext());
+        findViewById(R.id.routinesNav).setOnClickListener(v -> startActivity(new Intent(this, RoutineActivity.class)));
         RecyclerView list = findViewById(R.id.taskList); list.setLayoutManager(new LinearLayoutManager(this));
         adapter = new TaskAdapter(new TaskAdapter.Listener() {
             @Override public void onClick(Task task) { startActivity(new Intent(MainActivity.this, TaskDetailActivity.class).putExtra(TaskDetailActivity.EXTRA_TASK_ID, task.id)); }

@@ -16,7 +16,10 @@ android {
         versionName = "1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        // Set ACCOUNTABILITY_BASE_URL in local gradle.properties or CI for your HTTPS backend.
+        buildConfigField("String", "ACCOUNTABILITY_BASE_URL", "\"${providers.gradleProperty("ACCOUNTABILITY_BASE_URL").orElse("").get()}\"")
     }
+    buildFeatures { buildConfig = true }
 
     buildTypes {
         release {

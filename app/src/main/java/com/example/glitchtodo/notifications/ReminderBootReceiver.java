@@ -13,7 +13,10 @@ public class ReminderBootReceiver extends BroadcastReceiver {
         PendingResult result = goAsync();
         Context app = context.getApplicationContext();
         Executors.newSingleThreadExecutor().execute(() -> {
-            try { for (Task task : AppDatabase.getInstance(app).taskDao().getAllBlocking()) TaskReminderScheduler.schedule(app, task); }
+            try {
+                for (Task task : AppDatabase.getInstance(app).taskDao().getAllBlocking()) TaskReminderScheduler.schedule(app, task);
+                for (com.example.glitchtodo.model.Routine routine : AppDatabase.getInstance(app).routineDao().getActiveBlocking()) RoutineReminderScheduler.schedule(app, routine);
+            }
             finally { result.finish(); }
         });
     }
