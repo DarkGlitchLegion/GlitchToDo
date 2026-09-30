@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">GlitchToDo</string>
+    <string name="todos">Your tasks</string>
+    <string name="search_tasks">Search tasks</string>
+    <string name="all">All</string><string name="pending">Pending</string><string name="in_progress">In progress</string><string name="completed">Completed</string>
+    <string name="empty_tasks">Nothing here yet. Add a task to get started.</string>
+    <string name="no_description">No description</string>
+    <string name="task_meta">%1$s priority  ·  %2$s</string>
+    <string name="task_count">%1$d tasks</string>
+    <string name="add_task">Add task</string><string name="mark_completed">Mark task completed</string>
+    <string name="new_task">New task</string><string name="edit_task">Edit task</string>
+    <string name="title_required">Title *</string><string name="description_optional">Description (optional)</string>
+    <string name="priority">Priority</string><string name="status">Status</string>
+    <string name="choose_due_date">Choose due date (optional)</string><string name="due_date_value">Due %1$s</string><string name="no_due_date">No due date</string>
+    <string name="cancel">Cancel</string><string name="save_task">Save task</string><string name="save_changes">Save changes</string><string name="title_error">Please enter a task title.</string>
+    <string name="task_missing">This task is no longer available.</string>
+    <string name="priority_value">Priority: %1$s</string><string name="status_value">Status: %1$s</string>
+    <string name="created_value">Created %1$s</string><string name="updated_value">Updated %1$s</string>
+    <string name="change_status">Change status</string><string name="delete">Delete</string><string name="edit">Edit</string><string name="delete_task">Delete task?</string><string name="delete_confirmation">This task will be permanently deleted.</string>
+    <string-array name="priorities"><item>Low</item><item>Medium</item><item>High</item></string-array>
+    <string-array name="statuses"><item>Pending</item><item>In Progress</item><item>Completed</item></string-array>
+    <string name="good_morning">Good morning</string>
+    <string name="my_tasks">My Tasks</string>
+    <string name="due_today">Due today</string><string name="due_tomorrow">Due tomorrow</string><string name="due_on_date">Due %1$s</string><string name="overdue_due">Overdue</string>
+    <string name="due_time_value">%1$s · %2$s</string>
+    <string name="choose_due_time">Select time</string><string name="clear_due_date">Clear due date</string>
+    <string name="reminder_channel_name">Task Reminders</string><string name="reminder_channel_description">Notifications when a task reaches its due time.</string>
+    <string name="task_due">Task Due</string><string name="reminder_body">“%1$s” is due now.</string><string name="task_default_title">Your task</string>
+    <string name="notification_permission_rationale">Allow notifications to receive task due reminders.</string>
+    <string name="select_date_first">Choose a due date before selecting a time.</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="surface_dark">#FFFFFF</color>
+    <color name="card_dark">#FFFFFF</color>
+    <color name="card_border">#E7E9EE</color>
+    <color name="text_primary">#202431</color>
+    <color name="text_secondary">#737B8C</color>
+    <color name="accent">#5368C5</color>
+    <color name="priority_low">#41826B</color>
+    <color name="priority_medium">#A56C1B</color>
+    <color name="priority_high">#B64E55</color>
+    <color name="overdue">#B3261E</color>
+    <color name="success">#39836B</color>
+</resources>
